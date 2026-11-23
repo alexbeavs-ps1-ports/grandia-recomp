@@ -1,0 +1,107 @@
+{
+  "format_version": 1,
+  "id": "grandia-psx",
+  "name": "Grandia",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "grandia-recomp",
+  "rom_identity": {
+    "crc32": [
+      "ec1138b7",
+      "b26ba8ca"
+    ],
+    "md5": [
+      "b747f0978466588e198067aba8cd81f2",
+      "bfd84253d3d3e8acac7cc26d6336d3af"
+    ],
+    "sha1": [
+      "1670785bfc54d9888e2ea612acdd60b9cc025d35",
+      "c4a5d7528b711990312495719e06d63273974139"
+    ],
+    "disc_serials": [
+      "SCUS-94457",
+      "SCUS-94465"
+    ],
+    "sizes": [
+      693155568,
+      678142752
+    ],
+    "filenames": [
+      "Grandia (USA) (Disc 1).cue",
+      "Grandia (USA) (Disc 1).bin",
+      "Grandia (USA) (Disc 2).cue",
+      "Grandia (USA) (Disc 2).bin"
+    ],
+    "track_counts": [
+      1,
+      1
+    ],
+    "disc_fps": [
+      "06536e0d2c57985101790bbb6e5d20a038c2726fb18349686100ee27ee24d182",
+      "f0b9dbf4d5e1721b854bf72a6ea8489348bd5a87c0ce3f3b46ea3fae80216f4a"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/grandia-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "grandia-*-windows-x64.zip",
+      "linux-x64": "grandia-*-linux-x64.zip",
+      "macos-arm64": "grandia-*-macos-arm64.zip",
+      "macos-x64": "grandia-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "grandia.exe",
+    "linux": "grandia",
+    "macos": "grandia"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/grandia-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

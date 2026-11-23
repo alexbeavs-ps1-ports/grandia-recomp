@@ -1,0 +1,75 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "Grandia",
+    "id": "SCUS-94457",
+    "boot_exe": "SCUS_944.57"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "USA",
+    "players": 1
+  },
+  "rom_identity": {
+    "cue_name": "Grandia (USA) (Disc 1).cue",
+    "bin_name": "Grandia (USA) (Disc 1).bin",
+    "track_counts": [
+      1,
+      1
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 693155568,
+      "md5": "b747f0978466588e198067aba8cd81f2",
+      "sha1": "1670785bfc54d9888e2ea612acdd60b9cc025d35",
+      "crc32": "ec1138b7"
+    },
+    "disc_fp": "06536e0d2c57985101790bbb6e5d20a038c2726fb18349686100ee27ee24d182",
+    "discs": [
+      {
+        "index": 1,
+        "cue_name": "Grandia (USA) (Disc 1).cue",
+        "bin_name": "Grandia (USA) (Disc 1).bin",
+        "size": 693155568,
+        "md5": "b747f0978466588e198067aba8cd81f2",
+        "sha1": "1670785bfc54d9888e2ea612acdd60b9cc025d35",
+        "crc32": "ec1138b7",
+        "track_count": 1,
+        "serial": "SCUS-94457",
+        "disc_fp": "06536e0d2c57985101790bbb6e5d20a038c2726fb18349686100ee27ee24d182"
+      },
+      {
+        "index": 2,
+        "cue_name": "Grandia (USA) (Disc 2).cue",
+        "bin_name": "Grandia (USA) (Disc 2).bin",
+        "size": 678142752,
+        "md5": "bfd84253d3d3e8acac7cc26d6336d3af",
+        "sha1": "c4a5d7528b711990312495719e06d63273974139",
+        "crc32": "b26ba8ca",
+        "track_count": 1,
+        "serial": "SCUS-94465",
+        "disc_fp": "f0b9dbf4d5e1721b854bf72a6ea8489348bd5a87c0ce3f3b46ea3fae80216f4a"
+      }
+    ]
+  },
+  "exe": {
+    "load_address": "0x0001A000",
+    "entry_pc": "0x00024004",
+    "text_size": "0x00028000",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 361,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [
+    "cue has only 1 TRACK — Track-01-only dumps fail multi-track netplay/catalog gates; prefer a full Redump cue."
+  ],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}
